@@ -22,28 +22,6 @@
     "source": "@danfeng2"
   },
   {
-    "proxy": "101.47.87.224:443",
-    "ip": "101.47.87.224",
-    "port": 443,
-    "tls": true,
-    "clientIp": "113.105.80.93",
-    "clientIps": [
-      "113.105.80.93"
-    ],
-    "clientIpv4": "113.105.80.93",
-    "clientIpv6": "",
-    "dual_stack": false,
-    "country": "CN",
-    "country_name": "中国",
-    "country_cn": "中国",
-    "country_emoji": "🇨🇳",
-    "asn": "4134",
-    "asOrganization": "China Telecom",
-    "isp": "China Telecom",
-    "net_type": "isp",
-    "source": "@danfeng_chat"
-  },
-  {
     "proxy": "202.163.9.195:443",
     "ip": "202.163.9.195",
     "port": 443,
@@ -66,8 +44,30 @@
     "source": "@danfeng2"
   },
   {
-    "proxy": "140.207.243.44:443",
-    "ip": "140.207.243.44",
+    "proxy": "101.47.87.224:443",
+    "ip": "101.47.87.224",
+    "port": 443,
+    "tls": true,
+    "clientIp": "113.105.80.93",
+    "clientIps": [
+      "113.105.80.93"
+    ],
+    "clientIpv4": "113.105.80.93",
+    "clientIpv6": "",
+    "dual_stack": false,
+    "country": "CN",
+    "country_name": "中国",
+    "country_cn": "中国",
+    "country_emoji": "🇨🇳",
+    "asn": "4134",
+    "asOrganization": "China Telecom",
+    "isp": "China Telecom",
+    "net_type": "isp",
+    "source": "@danfeng_chat"
+  },
+  {
+    "proxy": "112.54.161.251:443",
+    "ip": "112.54.161.251",
     "port": 443,
     "tls": true,
     "clientIp": "112.54.161.251",
@@ -88,8 +88,8 @@
     "source": "@Xiaobei09/proxyip"
   },
   {
-    "proxy": "112.54.161.251:443",
-    "ip": "112.54.161.251",
+    "proxy": "140.207.243.44:443",
+    "ip": "140.207.243.44",
     "port": 443,
     "tls": true,
     "clientIp": "112.54.161.251",
