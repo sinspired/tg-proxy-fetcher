@@ -1,10 +1,9 @@
 ﻿url,proto,host,port,delay_ms,fail_count,status,colo,country,egress_ip,asn,isp,net_type,first_seen,source
-http://78.186.146.140:3310,http,78.186.146.140,3310,295,0,alive,IST,TR,78.186.146.140,AS47331 TTNet A.S.,TTNet A.S.,isp,2026-12-03 08:16:48,EDT-Pages
-http://8.213.151.128:3128,http,8.213.151.128,3128,373,0,alive,ICN,KR,8.213.151.128,AS45102 Alibaba Cloud,Alibaba Cloud,datacenter,2026-10-19 12:45:55,@otcfxq
-http://102.244.78.61:8082,http,102.244.78.61,8082,562,0,alive,SSA,CM,102.244.78.57,AS36912 Orange Cameroun SA,Orange Cameroun SA,isp,2026-12-22 11:11:22,EDT-Pages
-http://102.244.78.61:8088,http,102.244.78.61,8088,581,0,alive,SSA,CM,102.244.78.57,AS36912 Orange Cameroun SA,Orange Cameroun SA,isp,2026-12-22 11:11:22,EDT-Pages
-http://102.244.78.61:8090,http,102.244.78.61,8090,582,0,alive,SSA,CM,102.244.78.57,AS36912 Orange Cameroun SA,Orange Cameroun SA,isp,2026-12-13 12:49:13,EDT-Pages
-http://102.244.78.61:8081,http,102.244.78.61,8081,587,0,alive,SSA,CM,102.244.78.57,AS36912 Orange Cameroun SA,Orange Cameroun SA,isp,2026-12-13 12:49:13,EDT-Pages
-http://217.52.247.69:1981,http,217.52.247.69,1981,1583,0,alive,LHR,EG,217.52.247.69,AS36992 Etisalat Misr,Etisalat Misr,isp,2026-12-23 03:09:12,EDT-Pages
-http://154.59.56.76:999,http,154.59.56.76,999,2230,0,alive,BOG,VE,154.59.56.73,AS264778 Cogent Communications,Cogent Communications,isp,2026-12-18 07:41:13,EDT-Pages
-http://217.52.247.69:1976,http,217.52.247.69,1976,3134,0,alive,LHR,EG,217.52.247.69,AS36992 Etisalat Misr,Etisalat Misr,isp,2026-12-23 03:09:12,EDT-Pages
+http://78.186.146.140:3310,http,78.186.146.140,3310,288,0,alive,IST,TR,78.186.146.140,AS47331 TTNet A.S.,TTNet A.S.,isp,2026-12-03 08:16:48,EDT-Pages
+http://8.213.151.128:3128,http,8.213.151.128,3128,367,0,alive,ICN,KR,8.213.151.128,AS45102 Alibaba Cloud,Alibaba Cloud,datacenter,2026-10-19 12:45:55,@otcfxq
+http://217.52.247.69:1976,http,217.52.247.69,1976,430,0,alive,LHR,EG,217.52.247.69,AS36992 Etisalat Misr,Etisalat Misr,isp,2026-12-23 03:09:12,EDT-Pages
+http://102.244.78.61:8081,http,102.244.78.61,8081,447,0,alive,LOS,CM,102.244.78.57,AS36912 Orange Cameroun SA,Orange Cameroun SA,isp,2026-12-13 12:49:13,EDT-Pages
+http://102.244.78.61:8082,http,102.244.78.61,8082,460,0,alive,LOS,CM,102.244.78.57,AS36912 Orange Cameroun SA,Orange Cameroun SA,isp,2026-12-22 11:11:22,EDT-Pages
+http://217.52.247.69:1981,http,217.52.247.69,1981,471,0,alive,LHR,EG,217.52.247.69,AS36992 Etisalat Misr,Etisalat Misr,isp,2026-12-23 03:09:12,EDT-Pages
+http://102.244.78.61:8090,http,102.244.78.61,8090,490,0,alive,LOS,CM,102.244.78.57,AS36912 Orange Cameroun SA,Orange Cameroun SA,isp,2026-12-13 12:49:13,EDT-Pages
+http://102.244.78.61:8088,http,102.244.78.61,8088,605,0,alive,SSA,CM,102.244.78.57,AS36912 Orange Cameroun SA,Orange Cameroun SA,isp,2026-12-22 11:11:22,EDT-Pages

@@ -3904,7 +3904,9 @@
     "I-NET LLC": "AS198265",
     "Research and Education Network for Uganda": "AS327687",
     "Novgorod Datacom LLC": "AS16301",
-    "Netbeats Infoway Pvt. Ltd.": "AS137004"
+    "Netbeats Infoway Pvt. Ltd.": "AS137004",
+    "ZNET Telekom Zrt": "AS57389",
+    "Mpu Communications (Pty) Ltd": "AS328912"
   },
   "asn_to_isp": {
     "AS10001": "Mics Network Corporation",
@@ -7772,7 +7774,9 @@
     "AS198265": "I-NET LLC",
     "AS327687": "Research and Education Network for Uganda",
     "AS16301": "Novgorod Datacom LLC",
-    "AS137004": "Netbeats Infoway Pvt. Ltd."
+    "AS137004": "Netbeats Infoway Pvt. Ltd.",
+    "AS57389": "ZNET Telekom Zrt",
+    "AS328912": "Mpu Communications (Pty) Ltd"
   },
   "asn_to_net_type": {
     "AS10001": "isp",
@@ -12633,6 +12637,8 @@
     "AS198265": "isp",
     "AS327687": "education",
     "AS16301": "isp",
-    "AS137004": "isp"
+    "AS137004": "isp",
+    "AS57389": "isp",
+    "AS328912": "isp"
   }
 }
