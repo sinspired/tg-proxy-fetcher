@@ -3895,7 +3895,16 @@
     "OKAYAMA NETWORK INC.": "AS18129",
     "NetComBB Co.,Ltd.": "AS18150",
     "SWITCH": "AS559",
-    "Telia Finland Oyj": "AS1759"
+    "Telia Finland Oyj": "AS1759",
+    "Optisprint OOD": "AS29582",
+    "Cybernetics": "AS138255",
+    "Gorset LLC": "AS49776",
+    "Comnet Multimedia sp. z o.o.": "AS199846",
+    "Net-Connect s.r.o.": "AS197798",
+    "I-NET LLC": "AS198265",
+    "Research and Education Network for Uganda": "AS327687",
+    "Novgorod Datacom LLC": "AS16301",
+    "Netbeats Infoway Pvt. Ltd.": "AS137004"
   },
   "asn_to_isp": {
     "AS10001": "Mics Network Corporation",
@@ -7754,7 +7763,16 @@
     "AS18129": "OKAYAMA NETWORK INC.",
     "AS18150": "NetComBB Co.,Ltd.",
     "AS559": "SWITCH",
-    "AS1759": "Telia Finland Oyj"
+    "AS1759": "Telia Finland Oyj",
+    "AS29582": "Optisprint OOD",
+    "AS138255": "Cybernetics",
+    "AS49776": "Gorset LLC",
+    "AS199846": "Comnet Multimedia sp. z o.o.",
+    "AS197798": "Net-Connect s.r.o.",
+    "AS198265": "I-NET LLC",
+    "AS327687": "Research and Education Network for Uganda",
+    "AS16301": "Novgorod Datacom LLC",
+    "AS137004": "Netbeats Infoway Pvt. Ltd."
   },
   "asn_to_net_type": {
     "AS10001": "isp",
@@ -12606,6 +12624,15 @@
     "AS18129": "isp",
     "AS18150": "isp",
     "AS559": "education",
-    "AS1759": "isp"
+    "AS1759": "isp",
+    "AS29582": "isp",
+    "AS138255": "isp",
+    "AS49776": "isp",
+    "AS199846": "isp",
+    "AS197798": "isp",
+    "AS198265": "isp",
+    "AS327687": "education",
+    "AS16301": "isp",
+    "AS137004": "isp"
   }
 }

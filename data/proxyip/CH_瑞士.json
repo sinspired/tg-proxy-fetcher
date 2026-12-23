@@ -1,27 +1,5 @@
 [
   {
-    "proxy": "195.141.59.27:443",
-    "ip": "195.141.59.27",
-    "port": 443,
-    "tls": true,
-    "clientIp": "195.141.59.27",
-    "clientIps": [
-      "195.141.59.27"
-    ],
-    "clientIpv4": "195.141.59.27",
-    "clientIpv6": "",
-    "dual_stack": false,
-    "country": "CH",
-    "country_name": "瑞士",
-    "country_cn": "瑞士",
-    "country_emoji": "🇨🇭",
-    "asn": "6730",
-    "asOrganization": "Trueb AG",
-    "isp": "Trueb AG",
-    "net_type": "isp",
-    "source": "@Xiaobei09/proxyip"
-  },
-  {
     "proxy": "194.147.173.116:443",
     "ip": "194.147.173.116",
     "port": 443,
@@ -44,25 +22,25 @@
     "source": "@danfeng_chat"
   },
   {
-    "proxy": "209.99.184.60:443",
-    "ip": "209.99.184.60",
+    "proxy": "195.141.59.27:443",
+    "ip": "195.141.59.27",
     "port": 443,
     "tls": true,
-    "clientIp": "209.99.184.60",
+    "clientIp": "195.141.59.27",
     "clientIps": [
-      "209.99.184.60"
+      "195.141.59.27"
     ],
-    "clientIpv4": "209.99.184.60",
+    "clientIpv4": "195.141.59.27",
     "clientIpv6": "",
     "dual_stack": false,
     "country": "CH",
     "country_name": "瑞士",
     "country_cn": "瑞士",
     "country_emoji": "🇨🇭",
-    "asn": "402253",
-    "asOrganization": "SKN Subnet & Telecom",
-    "isp": "SKN Subnet & Telecom",
+    "asn": "6730",
+    "asOrganization": "Trueb AG",
+    "isp": "Trueb AG",
     "net_type": "isp",
-    "source": "@danfeng_chat"
+    "source": "@Xiaobei09/proxyip"
   }
 ]

@@ -1,43 +1,10 @@
 ﻿url,proto,host,port,delay_ms,fail_count,status,colo,country,egress_ip,asn,isp,net_type,first_seen,source
-http://201.77.110.129:999,http,201.77.110.129,999,241,0,alive,PHX,MX,201.77.110.129,AS265627 Nidix Networks S.a. De C.V.,Nidix Networks S.a. De C.V.,isp,2026-12-23 03:09:12,EDT-Pages
-http://8.213.151.128:3128,http,8.213.151.128,3128,256,0,alive,ICN,KR,8.213.151.128,AS45102 Alibaba Cloud,Alibaba Cloud,datacenter,2026-10-19 12:45:55,@otcfxq
-http://203.2.151.21:8080,http,203.2.151.21,8080,393,0,alive,CGK,ID,203.2.151.21,AS142043 PT BARAYA BARENG SADULUR,PT BARAYA BARENG SADULUR,isp,2026-12-23 03:09:12,EDT-Pages
-http://78.186.146.140:3310,http,78.186.146.140,3310,417,0,alive,IST,TR,78.186.146.140,AS47331 TTNet A.S.,TTNet A.S.,isp,2026-12-03 08:16:48,EDT-Pages
-http://113.11.179.234:8080,http,113.11.179.234,8080,432,0,alive,CGK,ID,113.11.179.234,AS17451 BIZNET,BIZNET,isp,2026-12-23 03:09:12,EDT-Pages
-http://202.93.245.34:1111,http,202.93.245.34,1111,440,0,alive,CGK,ID,202.93.245.34,AS38778 PT. Dutakom Wibawa Putra,PT. Dutakom Wibawa Putra,isp,2026-12-23 03:09:12,EDT-Pages
-http://118.179.179.110:8080,http,118.179.179.110,8080,486,0,alive,DAC,BD,118.179.179.110,AS23956 AmberIT Limited,AmberIT Limited,isp,2026-12-23 03:09:12,EDT-Pages
-http://217.52.247.69:1981,http,217.52.247.69,1981,500,0,alive,LHR,EG,217.52.247.69,AS36992 Etisalat Misr,Etisalat Misr,isp,2026-12-23 03:09:12,EDT-Pages
-http://201.4.69.134:8080,http,201.4.69.134,8080,517,0,alive,IST,TR,201.4.69.134,AS216472 High Speed For Internet Services L.L.C,High Speed For Internet Services L.L.C,isp,2026-12-23 03:09:12,EDT-Pages
-http://160.22.195.10:8097,http,160.22.195.10,8097,526,0,alive,SIN,ID,160.22.195.10,AS152826 PT Aiira Media Solution,PT Aiira Media Solution,isp,2026-12-23 03:09:12,EDT-Pages
-http://102.244.78.61:8082,http,102.244.78.61,8082,533,0,alive,LOS,CM,102.244.78.57,AS36912 Orange Cameroun SA,Orange Cameroun SA,isp,2026-12-22 11:11:22,EDT-Pages
-http://176.88.166.207:8080,http,176.88.166.207,8080,566,0,alive,FRA,TR,176.88.166.207,AS34984 Superonline Iletisim Hizmetleri A.S.,Superonline Iletisim Hizmetleri A.S.,isp,2026-12-23 03:09:12,EDT-Pages
-http://217.52.247.69:1976,http,217.52.247.69,1976,580,0,alive,LHR,EG,217.52.247.69,AS36992 Etisalat Misr,Etisalat Misr,isp,2026-12-23 03:09:12,EDT-Pages
-http://196.204.80.108:1981,http,196.204.80.108,1981,685,0,alive,MRS,EG,196.204.80.108,AS24835 Vodafone Data - Egypt,Vodafone Data - Egypt,isp,2026-12-23 03:09:12,EDT-Pages
-http://102.244.78.61:8089,http,102.244.78.61,8089,695,0,alive,SSA,CM,102.244.78.57,AS36912 Orange Cameroun SA,Orange Cameroun SA,isp,2026-12-13 12:49:13,EDT-Pages
-http://102.244.78.61:8090,http,102.244.78.61,8090,697,0,alive,SSA,CM,102.244.78.57,AS36912 Orange Cameroun SA,Orange Cameroun SA,isp,2026-12-13 12:49:13,EDT-Pages
-http://102.244.78.61:8081,http,102.244.78.61,8081,705,0,alive,SSA,CM,102.244.78.57,AS36912 Orange Cameroun SA,Orange Cameroun SA,isp,2026-12-13 12:49:13,EDT-Pages
-http://102.244.78.61:8080,http,102.244.78.61,8080,717,0,alive,SSA,CM,102.244.78.57,AS36912 Orange Cameroun SA,Orange Cameroun SA,isp,2026-12-22 11:11:22,EDT-Pages
-http://102.244.78.61:8088,http,102.244.78.61,8088,897,0,alive,LIS,CM,102.244.78.57,AS36912 Orange Cameroun SA,Orange Cameroun SA,isp,2026-12-22 11:11:22,EDT-Pages
-http://49.156.44.116:8080,http,49.156.44.116,8080,1159,0,alive,SIN,KH,49.156.44.116,AS24492 WiCAM Corporation Ltd,WiCAM Corporation Ltd,isp,2026-12-23 03:09:12,EDT-Pages
-http://201.28.86.18:61804,http,201.28.86.18,61804,1163,0,alive,GRU,BR,201.28.86.18,AS10429 TELEFÔNICA BRASIL S.A,TELEFÔNICA BRASIL S.A,isp,2026-12-23 03:09:12,EDT-Pages
-http://190.12.150.244:999,http,190.12.150.244,999,1238,0,alive,BOG,EC,190.12.150.244,AS271795 Servitelconet Cia. Ltda.,Servitelconet Cia. Ltda.,isp,2026-12-18 07:41:13,EDT-Pages
-http://203.128.69.230:8080,http,203.128.69.230,8080,1438,0,alive,CGK,ID,203.128.69.230,AS18103 Neuviz,Neuviz,isp,2026-12-23 03:09:12,EDT-Pages
-http://103.192.174.196:1080,http,103.192.174.196,1080,1451,0,alive,CGK,ID,9.154.44.235,AS63859 PT Mora Telematika Indonesia TBK,PT Mora Telematika Indonesia TBK,isp,2026-12-23 03:09:12,EDT-Pages
-http://160.19.16.66:8080,http,160.19.16.66,8080,1526,0,alive,SIN,ID,160.19.16.66,AS152073 PT Media Balai Nusa,PT Media Balai Nusa,isp,2026-12-22 11:11:22,EDT-Pages
-http://103.166.158.193:1080,http,103.166.158.193,1080,1791,0,alive,CGK,ID,103.166.158.193,AS141955 PT Timor Lintas Nusantara,PT Timor Lintas Nusantara,isp,2026-12-23 03:09:12,EDT-Pages
-http://181.78.195.137:999,http,181.78.195.137,999,1926,0,alive,GYE,EC,205.235.1.36,AS23031 PRODATA,PRODATA,isp,2026-12-23 03:09:12,EDT-Pages
-http://109.224.2.58:8080,http,109.224.2.58,8080,2222,0,alive,BGW,IQ,109.224.2.58,AS203214 Hulum,Hulum,isp,2026-12-23 03:09:12,EDT-Pages
-http://148.230.227.72:999,http,148.230.227.72,999,2266,0,alive,MEX,MX,148.230.227.72,"AS22884 TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.","TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",isp,2026-12-23 03:09:12,EDT-Pages
-http://187.243.251.66:999,http,187.243.251.66,999,2337,0,alive,LAX,MX,187.243.251.66,"AS13999 Mega Cable, S.A. de C.V.","Mega Cable, S.A. de C.V.",isp,2026-12-23 03:09:12,EDT-Pages
-http://154.59.56.76:999,http,154.59.56.76,999,2348,0,alive,BOG,VE,154.59.56.73,AS264778 Cogent Communications,Cogent Communications,isp,2026-12-18 07:41:13,EDT-Pages
-http://38.51.243.189:999,http,38.51.243.189,999,2382,0,alive,BOG,CO,38.51.243.186,AS272869 Intercomm de Narino,Intercomm de Narino,isp,2026-12-23 03:09:12,EDT-Pages
-http://103.165.41.114:3128,http,103.165.41.114,3128,2438,0,alive,CGK,ID,103.165.41.114,AS17995 PT iForte Global Internet,PT iForte Global Internet,isp,2026-12-18 07:41:13,EDT-Pages
-http://176.111.37.5:39811,http,176.111.37.5,39811,2593,0,alive,ARN,SE,176.111.37.5,AS214743 Cogento Backbone Limited,Cogento Backbone Limited,isp,2026-12-22 11:11:22,EDT-Pages
-http://185.146.138.159:8080,http,185.146.138.159,8080,2660,0,alive,IST,SY,185.146.138.159,AS213812 AlSalamNet,AlSalamNet,isp,2026-12-23 03:09:12,EDT-Pages
-http://138.252.253.3:8080,http,138.252.253.3,8080,2853,0,alive,CGK,ID,138.252.253.3,AS139257 PT Adhifa Nasha Saqeena,PT Adhifa Nasha Saqeena,isp,2026-12-23 03:09:12,EDT-Pages
-http://197.164.101.13:1981,http,197.164.101.13,1981,2985,0,alive,MRS,EG,197.164.101.13,AS24863 Link Egypt (Link.NET),Link Egypt (Link.NET),isp,2026-12-22 11:11:22,EDT-Pages
-http://185.225.41.228:7890,http,185.225.41.228,7890,2997,0,alive,FCO,SY,185.225.41.228,AS29256 Syrian Telecommunication Private Closed Joint Stock Company,Syrian Telecommunication Private Closed Joint Stock Company,isp,2026-12-23 03:09:12,EDT-Pages
-http://103.165.123.109:8080,http,103.165.123.109,8080,3129,0,alive,CGK,ID,103.165.123.109,AS17995 PT iForte Global Internet,PT iForte Global Internet,isp,2026-12-23 03:09:12,EDT-Pages
-http://126.209.107.171:8082,http,126.209.107.171,8082,3192,0,alive,MNL,PH,126.209.124.211,AS135607 Responsible Internet Sustainability Effort,Responsible Internet Sustainability Effort,isp,2026-12-23 03:09:12,EDT-Pages
-http://177.234.217.235:999,http,177.234.217.235,999,3345,0,alive,GYE,EC,177.234.217.92,AS52468 Ufinet Panama S.A.,Ufinet Panama S.A.,isp,2026-12-22 11:11:22,EDT-Pages
-http://177.234.217.84:999,http,177.234.217.84,999,3410,0,alive,GYE,EC,177.234.217.83,AS52468 Ufinet Panama S.A.,Ufinet Panama S.A.,isp,2026-12-23 03:09:12,EDT-Pages
+http://78.186.146.140:3310,http,78.186.146.140,3310,295,0,alive,IST,TR,78.186.146.140,AS47331 TTNet A.S.,TTNet A.S.,isp,2026-12-03 08:16:48,EDT-Pages
+http://8.213.151.128:3128,http,8.213.151.128,3128,373,0,alive,ICN,KR,8.213.151.128,AS45102 Alibaba Cloud,Alibaba Cloud,datacenter,2026-10-19 12:45:55,@otcfxq
+http://102.244.78.61:8082,http,102.244.78.61,8082,562,0,alive,SSA,CM,102.244.78.57,AS36912 Orange Cameroun SA,Orange Cameroun SA,isp,2026-12-22 11:11:22,EDT-Pages
+http://102.244.78.61:8088,http,102.244.78.61,8088,581,0,alive,SSA,CM,102.244.78.57,AS36912 Orange Cameroun SA,Orange Cameroun SA,isp,2026-12-22 11:11:22,EDT-Pages
+http://102.244.78.61:8090,http,102.244.78.61,8090,582,0,alive,SSA,CM,102.244.78.57,AS36912 Orange Cameroun SA,Orange Cameroun SA,isp,2026-12-13 12:49:13,EDT-Pages
+http://102.244.78.61:8081,http,102.244.78.61,8081,587,0,alive,SSA,CM,102.244.78.57,AS36912 Orange Cameroun SA,Orange Cameroun SA,isp,2026-12-13 12:49:13,EDT-Pages
+http://217.52.247.69:1981,http,217.52.247.69,1981,1583,0,alive,LHR,EG,217.52.247.69,AS36992 Etisalat Misr,Etisalat Misr,isp,2026-12-23 03:09:12,EDT-Pages
+http://154.59.56.76:999,http,154.59.56.76,999,2230,0,alive,BOG,VE,154.59.56.73,AS264778 Cogent Communications,Cogent Communications,isp,2026-12-18 07:41:13,EDT-Pages
+http://217.52.247.69:1976,http,217.52.247.69,1976,3134,0,alive,LHR,EG,217.52.247.69,AS36992 Etisalat Misr,Etisalat Misr,isp,2026-12-23 03:09:12,EDT-Pages

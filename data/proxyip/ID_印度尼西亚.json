@@ -22,28 +22,6 @@
     "source": "@cmliussss_all"
   },
   {
-    "proxy": "43.173.1.153:8443",
-    "ip": "43.173.1.153",
-    "port": 8443,
-    "tls": true,
-    "clientIp": "2404:c0:aa07:ddc2:3647:d4ff:fed5:4a24",
-    "clientIps": [
-      "2404:c0:aa07:ddc2:3647:d4ff:fed5:4a24"
-    ],
-    "clientIpv4": "",
-    "clientIpv6": "2404:c0:aa07:ddc2:3647:d4ff:fed5:4a24",
-    "dual_stack": false,
-    "country": "ID",
-    "country_name": "印度尼西亚",
-    "country_cn": "印度尼西亚",
-    "country_emoji": "🇮🇩",
-    "asn": "23693",
-    "asOrganization": "PT. Telekomunikasi Selular",
-    "isp": "PT. Telekomunikasi Selular",
-    "net_type": "isp",
-    "source": "@otcjlq"
-  },
-  {
     "proxy": "43.229.254.182:443",
     "ip": "43.229.254.182",
     "port": 443,
@@ -64,6 +42,28 @@
     "isp": "PT. Media Antar Nusa",
     "net_type": "isp",
     "source": "@cmliussss_all"
+  },
+  {
+    "proxy": "43.173.1.153:8443",
+    "ip": "43.173.1.153",
+    "port": 8443,
+    "tls": true,
+    "clientIp": "2404:c0:aa07:ddc2:3647:d4ff:fed5:4a24",
+    "clientIps": [
+      "2404:c0:aa07:ddc2:3647:d4ff:fed5:4a24"
+    ],
+    "clientIpv4": "",
+    "clientIpv6": "2404:c0:aa07:ddc2:3647:d4ff:fed5:4a24",
+    "dual_stack": false,
+    "country": "ID",
+    "country_name": "印度尼西亚",
+    "country_cn": "印度尼西亚",
+    "country_emoji": "🇮🇩",
+    "asn": "23693",
+    "asOrganization": "PT. Telekomunikasi Selular",
+    "isp": "PT. Telekomunikasi Selular",
+    "net_type": "isp",
+    "source": "@otcjlq"
   },
   {
     "proxy": "103.153.131.67:443",

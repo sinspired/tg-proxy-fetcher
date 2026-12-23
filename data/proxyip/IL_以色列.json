@@ -22,9 +22,9 @@
     "source": "@danfeng_chat"
   },
   {
-    "proxy": "82.166.137.24:2083",
+    "proxy": "82.166.137.24:8443",
     "ip": "82.166.137.24",
-    "port": 2083,
+    "port": 8443,
     "tls": true,
     "clientIp": "82.166.137.24",
     "clientIps": [
@@ -88,9 +88,9 @@
     "source": "@Xiaobei09/proxyip"
   },
   {
-    "proxy": "82.166.137.24:2096",
+    "proxy": "82.166.137.24:2083",
     "ip": "82.166.137.24",
-    "port": 2096,
+    "port": 2083,
     "tls": true,
     "clientIp": "82.166.137.24",
     "clientIps": [
@@ -110,9 +110,9 @@
     "source": "@Xiaobei09/proxyip"
   },
   {
-    "proxy": "82.166.137.24:8443",
+    "proxy": "82.166.137.24:2096",
     "ip": "82.166.137.24",
-    "port": 8443,
+    "port": 2096,
     "tls": true,
     "clientIp": "82.166.137.24",
     "clientIps": [
