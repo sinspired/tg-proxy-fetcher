@@ -44,28 +44,6 @@
     "source": "@otcjlq"
   },
   {
-    "proxy": "158.51.78.244:443",
-    "ip": "158.51.78.244",
-    "port": 443,
-    "tls": true,
-    "clientIp": "158.51.78.244",
-    "clientIps": [
-      "158.51.78.244"
-    ],
-    "clientIpv4": "158.51.78.244",
-    "clientIpv6": "",
-    "dual_stack": false,
-    "country": "BG",
-    "country_name": "保加利亚",
-    "country_cn": "保加利亚",
-    "country_emoji": "🇧🇬",
-    "asn": "209604",
-    "asOrganization": "2E TELEKOMUNIKASYON LTD STI",
-    "isp": "2E TELEKOMUNIKASYON LTD STI",
-    "net_type": "isp",
-    "source": "@otcjlq"
-  },
-  {
     "proxy": "83.228.117.233:443",
     "ip": "83.228.117.233",
     "port": 443,
@@ -86,6 +64,28 @@
     "isp": "Vivacom Bulgaria EAD",
     "net_type": "isp",
     "source": "@danfeng2"
+  },
+  {
+    "proxy": "158.51.78.244:443",
+    "ip": "158.51.78.244",
+    "port": 443,
+    "tls": true,
+    "clientIp": "158.51.78.244",
+    "clientIps": [
+      "158.51.78.244"
+    ],
+    "clientIpv4": "158.51.78.244",
+    "clientIpv6": "",
+    "dual_stack": false,
+    "country": "BG",
+    "country_name": "保加利亚",
+    "country_cn": "保加利亚",
+    "country_emoji": "🇧🇬",
+    "asn": "209604",
+    "asOrganization": "2E TELEKOMUNIKASYON LTD STI",
+    "isp": "2E TELEKOMUNIKASYON LTD STI",
+    "net_type": "isp",
+    "source": "@otcjlq"
   },
   {
     "proxy": "185.240.147.103:2053",

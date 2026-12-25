@@ -1,27 +1,5 @@
 [
   {
-    "proxy": "194.147.173.116:443",
-    "ip": "194.147.173.116",
-    "port": 443,
-    "tls": true,
-    "clientIp": "195.141.59.25",
-    "clientIps": [
-      "195.141.59.25"
-    ],
-    "clientIpv4": "195.141.59.25",
-    "clientIpv6": "",
-    "dual_stack": false,
-    "country": "CH",
-    "country_name": "瑞士",
-    "country_cn": "瑞士",
-    "country_emoji": "🇨🇭",
-    "asn": "6730",
-    "asOrganization": "Sunrise GmbH",
-    "isp": "Sunrise GmbH",
-    "net_type": "isp",
-    "source": "@danfeng_chat"
-  },
-  {
     "proxy": "195.141.59.27:443",
     "ip": "195.141.59.27",
     "port": 443,
@@ -42,5 +20,27 @@
     "isp": "Trueb AG",
     "net_type": "isp",
     "source": "@Xiaobei09/proxyip"
+  },
+  {
+    "proxy": "194.147.173.116:443",
+    "ip": "194.147.173.116",
+    "port": 443,
+    "tls": true,
+    "clientIp": "195.141.59.25",
+    "clientIps": [
+      "195.141.59.25"
+    ],
+    "clientIpv4": "195.141.59.25",
+    "clientIpv6": "",
+    "dual_stack": false,
+    "country": "CH",
+    "country_name": "瑞士",
+    "country_cn": "瑞士",
+    "country_emoji": "🇨🇭",
+    "asn": "6730",
+    "asOrganization": "Sunrise GmbH",
+    "isp": "Sunrise GmbH",
+    "net_type": "isp",
+    "source": "@danfeng_chat"
   }
 ]
